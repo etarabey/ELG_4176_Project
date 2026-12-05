@@ -1,7 +1,7 @@
 /* Include files */
 
 #include "modelInterface.h"
-#include "m_vLPFItRXOq1cC6xjN5SrIC.h"
+#include "m_ADz2looGnnMifWcH62DAuB.h"
 #include "mwmathutil.h"
 
 /* Type Definitions */
@@ -380,24 +380,24 @@ static emlrtRSInfo hc_emlrtRSI = { 237,/* lineNo */
 };
 
 /* Function Declarations */
-static void cgxe_mdl_start(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance);
-static void cgxe_mdl_initialize(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_start(InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance);
+static void cgxe_mdl_initialize(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
-static void cgxe_mdl_outputs(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_outputs(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
-static void cgxe_mdl_update(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_update(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
-static void cgxe_mdl_derivative(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_derivative(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
-static void cgxe_mdl_enable(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_enable(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
-static void cgxe_mdl_disable(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_disable(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
-static void cgxe_mdl_terminate(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_terminate(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
 static void mw__internal__system__init__fcn
-  (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance);
-static void mw__internal__call__setup(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+  (InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance);
+static void mw__internal__call__setup(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, real_T EbNo, real_T SignalPower);
 static void AWGNChannelBase_set_EbNo(const emlrtStack *sp,
   comm_internal_AWGNChannel *obj, real_T val);
@@ -409,25 +409,25 @@ static void AWGNChannelBase_getStandardDeviation(const emlrtStack *sp,
   comm_internal_AWGNChannel *obj);
 static void AWGNChannelBase_setupImpl(const emlrtStack *sp,
   comm_internal_AWGNChannel *obj);
-static void rng(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance, const
+static void rng(InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance, const
                 emlrtStack *sp);
 static real_T now(void);
-static void mw__internal__call__reset(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void mw__internal__call__reset(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, real_T EbNo, real_T SignalPower);
-static creal_T mw__internal__call__step(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static creal_T mw__internal__call__step(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, real_T EbNo, real_T SignalPower,
   creal_T b_u0);
-static creal_T complexLike(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance,
+static creal_T complexLike(InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance,
   const emlrtStack *sp);
 static void genrandu(uint32_T s, uint32_T *e_state, real_T *r);
-static creal_T eml_rand_mt19937ar_stateful(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static creal_T eml_rand_mt19937ar_stateful(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp);
-static const mxArray *emlrt_marshallOut(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static const mxArray *emlrt_marshallOut(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
 static const mxArray *b_emlrt_marshallOut(const uint32_T u[2]);
 static const mxArray *cgxe_mdl_get_sim_state
-  (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance);
-static void emlrt_marshallIn(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+  (InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance);
+static void emlrt_marshallIn(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, const mxArray *u);
 static uint32_T b_emlrt_marshallIn(const emlrtStack *sp, const mxArray *nullptr,
   const char_T *identifier);
@@ -457,7 +457,7 @@ static void n_emlrt_marshallIn(const emlrtStack *sp, const mxArray *u, const
   emlrtMsgIdentifier *parentId, uint32_T y[8]);
 static real_T o_emlrt_marshallIn(const emlrtStack *sp, const mxArray *u, const
   emlrtMsgIdentifier *parentId);
-static void cgxe_mdl_set_sim_state(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_set_sim_state(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const mxArray *st);
 static const mxArray *message(const emlrtStack *sp, const mxArray *m1, const
   mxArray *m2, emlrtMCInfo *location);
@@ -485,11 +485,11 @@ static real_T genrandn(uint32_T e_state[2]);
 static real_T eml_rand_mt19937ar(const emlrtStack *sp, uint32_T e_state[625]);
 static void genrand_uint32_vector(uint32_T mt[625], uint32_T u[2]);
 static real_T b_genrandu(const emlrtStack *sp, uint32_T mt[625]);
-static void init_simulink_io_address(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void init_simulink_io_address(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance);
 
 /* Function Definitions */
-static void cgxe_mdl_start(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance)
+static void cgxe_mdl_start(InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance)
 {
   emlrtStack st = { NULL,              /* site */
     NULL,                              /* tls */
@@ -508,7 +508,7 @@ static void cgxe_mdl_start(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance
   cgxertRestoreGcb(moduleInstance->S, -1, -1);
 }
 
-static void cgxe_mdl_initialize(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_initialize(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   emlrtStack st = { NULL,              /* site */
@@ -528,7 +528,7 @@ static void cgxe_mdl_initialize(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
   cgxertRestoreGcb(moduleInstance->S, -1, -1);
 }
 
-static void cgxe_mdl_outputs(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_outputs(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   emlrtStack st = { NULL,              /* site */
@@ -547,31 +547,31 @@ static void cgxe_mdl_outputs(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
   cgxertRestoreGcb(moduleInstance->S, -1, -1);
 }
 
-static void cgxe_mdl_update(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_update(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   (void)moduleInstance;
 }
 
-static void cgxe_mdl_derivative(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_derivative(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   (void)moduleInstance;
 }
 
-static void cgxe_mdl_enable(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_enable(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   (void)moduleInstance;
 }
 
-static void cgxe_mdl_disable(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_disable(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   (void)moduleInstance;
 }
 
-static void cgxe_mdl_terminate(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_terminate(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   cgxertSetGcb(moduleInstance->S, -1, -1);
@@ -579,7 +579,7 @@ static void cgxe_mdl_terminate(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
 }
 
 static void mw__internal__system__init__fcn
-  (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance)
+  (InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance)
 {
   static uint32_T uv[625] = { 5489U, 1301868182U, 2938499221U, 2950281878U,
     1875628136U, 751856242U, 944701696U, 2243192071U, 694061057U, 219885934U,
@@ -720,7 +720,7 @@ static void mw__internal__system__init__fcn
   moduleInstance->d_state_not_empty = true;
 }
 
-static void mw__internal__call__setup(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void mw__internal__call__setup(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, real_T EbNo, real_T SignalPower)
 {
   static const int32_T iv[2] = { 1, 51 };
@@ -1480,7 +1480,7 @@ static void AWGNChannelBase_setupImpl(const emlrtStack *sp,
   obj->pIsVarChannel = false;
 }
 
-static void rng(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance, const
+static void rng(InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance, const
                 emlrtStack *sp)
 {
   static const int32_T iv[2] = { 1, 22 };
@@ -1678,7 +1678,7 @@ static real_T now(void)
   return y;
 }
 
-static void mw__internal__call__reset(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void mw__internal__call__reset(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, real_T EbNo, real_T SignalPower)
 {
   static const int32_T iv[2] = { 1, 45 };
@@ -1775,7 +1775,7 @@ static void mw__internal__call__reset(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
   }
 }
 
-static creal_T mw__internal__call__step(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static creal_T mw__internal__call__step(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, real_T EbNo, real_T SignalPower,
   creal_T b_u0)
 {
@@ -2103,7 +2103,7 @@ static creal_T mw__internal__call__step(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
   return c_y0;
 }
 
-static creal_T complexLike(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance,
+static creal_T complexLike(InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance,
   const emlrtStack *sp)
 {
   emlrtStack b_st;
@@ -2239,7 +2239,7 @@ static void genrandu(uint32_T s, uint32_T *e_state, real_T *r)
   *r = (real_T)*e_state * 4.6566128752457969E-10;
 }
 
-static creal_T eml_rand_mt19937ar_stateful(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static creal_T eml_rand_mt19937ar_stateful(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp)
 {
   emlrtStack st;
@@ -2266,7 +2266,7 @@ static creal_T eml_rand_mt19937ar_stateful(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
   return r;
 }
 
-static const mxArray *emlrt_marshallOut(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static const mxArray *emlrt_marshallOut(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   static const int32_T iv2[2] = { 1, 8 };
@@ -2464,7 +2464,7 @@ static const mxArray *b_emlrt_marshallOut(const uint32_T u[2])
 }
 
 static const mxArray *cgxe_mdl_get_sim_state
-  (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance)
+  (InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance)
 {
   const mxArray *st;
   st = NULL;
@@ -2472,7 +2472,7 @@ static const mxArray *cgxe_mdl_get_sim_state
   return st;
 }
 
-static void emlrt_marshallIn(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void emlrt_marshallIn(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const emlrtStack *sp, const mxArray *u)
 {
   emlrtMsgIdentifier thisId;
@@ -2709,7 +2709,7 @@ static real_T o_emlrt_marshallIn(const emlrtStack *sp, const mxArray *u, const
   return y;
 }
 
-static void cgxe_mdl_set_sim_state(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void cgxe_mdl_set_sim_state(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance, const mxArray *st)
 {
   emlrtStack b_st = { NULL,            /* site */
@@ -3303,7 +3303,7 @@ static real_T b_genrandu(const emlrtStack *sp, uint32_T mt[625])
     u_idx_1);
 }
 
-static void init_simulink_io_address(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
+static void init_simulink_io_address(InstanceStruct_ADz2looGnnMifWcH62DAuB
   *moduleInstance)
 {
   moduleInstance->emlrtRootTLSGlobal = (void *)cgxertGetEMLRTCtx
@@ -3314,86 +3314,86 @@ static void init_simulink_io_address(InstanceStruct_vLPFItRXOq1cC6xjN5SrIC
 }
 
 /* CGXE Glue Code */
-static void mdlOutputs_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S, int_T tid)
+static void mdlOutputs_ADz2looGnnMifWcH62DAuB(SimStruct *S, int_T tid)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_outputs(moduleInstance);
 }
 
-static void mdlInitialize_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static void mdlInitialize_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_initialize(moduleInstance);
 }
 
-static void mdlUpdate_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S, int_T tid)
+static void mdlUpdate_ADz2looGnnMifWcH62DAuB(SimStruct *S, int_T tid)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_update(moduleInstance);
 }
 
-static void mdlDerivatives_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static void mdlDerivatives_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_derivative(moduleInstance);
 }
 
-static mxArray* getSimState_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static mxArray* getSimState_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
   mxArray* mxSS;
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   mxSS = (mxArray *) cgxe_mdl_get_sim_state(moduleInstance);
   return mxSS;
 }
 
-static void setSimState_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S, const mxArray *ss)
+static void setSimState_ADz2looGnnMifWcH62DAuB(SimStruct *S, const mxArray *ss)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_set_sim_state(moduleInstance, emlrtAlias(ss));
 }
 
-static void mdlTerminate_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static void mdlTerminate_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_terminate(moduleInstance);
   free((void *)moduleInstance);
 }
 
-static void mdlEnable_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static void mdlEnable_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_enable(moduleInstance);
 }
 
-static void mdlDisable_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static void mdlDisable_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)cgxertGetRuntimeInstance(S);
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)cgxertGetRuntimeInstance(S);
   cgxe_mdl_disable(moduleInstance);
 }
 
-static void mdlStart_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static void mdlStart_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
-  InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *moduleInstance =
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC *)calloc(1, sizeof
-    (InstanceStruct_vLPFItRXOq1cC6xjN5SrIC));
+  InstanceStruct_ADz2looGnnMifWcH62DAuB *moduleInstance =
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB *)calloc(1, sizeof
+    (InstanceStruct_ADz2looGnnMifWcH62DAuB));
   moduleInstance->S = S;
   cgxertSetRuntimeInstance(S, (void *)moduleInstance);
-  ssSetmdlOutputs(S, mdlOutputs_vLPFItRXOq1cC6xjN5SrIC);
-  ssSetmdlInitializeConditions(S, mdlInitialize_vLPFItRXOq1cC6xjN5SrIC);
-  ssSetmdlUpdate(S, mdlUpdate_vLPFItRXOq1cC6xjN5SrIC);
-  ssSetmdlDerivatives(S, mdlDerivatives_vLPFItRXOq1cC6xjN5SrIC);
-  ssSetmdlTerminate(S, mdlTerminate_vLPFItRXOq1cC6xjN5SrIC);
-  ssSetmdlEnable(S, mdlEnable_vLPFItRXOq1cC6xjN5SrIC);
-  ssSetmdlDisable(S, mdlDisable_vLPFItRXOq1cC6xjN5SrIC);
+  ssSetmdlOutputs(S, mdlOutputs_ADz2looGnnMifWcH62DAuB);
+  ssSetmdlInitializeConditions(S, mdlInitialize_ADz2looGnnMifWcH62DAuB);
+  ssSetmdlUpdate(S, mdlUpdate_ADz2looGnnMifWcH62DAuB);
+  ssSetmdlDerivatives(S, mdlDerivatives_ADz2looGnnMifWcH62DAuB);
+  ssSetmdlTerminate(S, mdlTerminate_ADz2looGnnMifWcH62DAuB);
+  ssSetmdlEnable(S, mdlEnable_ADz2looGnnMifWcH62DAuB);
+  ssSetmdlDisable(S, mdlDisable_ADz2looGnnMifWcH62DAuB);
   cgxe_mdl_start(moduleInstance);
 
   {
@@ -3403,42 +3403,42 @@ static void mdlStart_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
   }
 }
 
-static void mdlProcessParameters_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S)
+static void mdlProcessParameters_ADz2looGnnMifWcH62DAuB(SimStruct *S)
 {
 }
 
-void method_dispatcher_vLPFItRXOq1cC6xjN5SrIC(SimStruct *S, int_T method, void
+void method_dispatcher_ADz2looGnnMifWcH62DAuB(SimStruct *S, int_T method, void
   *data)
 {
   switch (method) {
    case SS_CALL_MDL_START:
-    mdlStart_vLPFItRXOq1cC6xjN5SrIC(S);
+    mdlStart_ADz2looGnnMifWcH62DAuB(S);
     break;
 
    case SS_CALL_MDL_PROCESS_PARAMETERS:
-    mdlProcessParameters_vLPFItRXOq1cC6xjN5SrIC(S);
+    mdlProcessParameters_ADz2looGnnMifWcH62DAuB(S);
     break;
 
    case SS_CALL_MDL_GET_SIM_STATE:
-    *((mxArray**) data) = getSimState_vLPFItRXOq1cC6xjN5SrIC(S);
+    *((mxArray**) data) = getSimState_ADz2looGnnMifWcH62DAuB(S);
     break;
 
    case SS_CALL_MDL_SET_SIM_STATE:
-    setSimState_vLPFItRXOq1cC6xjN5SrIC(S, (const mxArray *) data);
+    setSimState_ADz2looGnnMifWcH62DAuB(S, (const mxArray *) data);
     break;
 
    default:
     /* Unhandled method */
     /*
        sf_mex_error_message("Stateflow Internal Error:\n"
-       "Error calling method dispatcher for module: vLPFItRXOq1cC6xjN5SrIC.\n"
+       "Error calling method dispatcher for module: ADz2looGnnMifWcH62DAuB.\n"
        "Can't handle method %d.\n", method);
      */
     break;
   }
 }
 
-mxArray *cgxe_vLPFItRXOq1cC6xjN5SrIC_BuildInfoUpdate(void)
+mxArray *cgxe_ADz2looGnnMifWcH62DAuB_BuildInfoUpdate(void)
 {
   mxArray * mxBIArgs;
   mxArray * elem_1;
@@ -3495,7 +3495,7 @@ mxArray *cgxe_vLPFItRXOq1cC6xjN5SrIC_BuildInfoUpdate(void)
   return mxBIArgs;
 }
 
-mxArray *cgxe_vLPFItRXOq1cC6xjN5SrIC_fallback_info(void)
+mxArray *cgxe_ADz2looGnnMifWcH62DAuB_fallback_info(void)
 {
   const char* fallbackInfoFields[] = { "fallbackType", "incompatiableSymbol" };
 

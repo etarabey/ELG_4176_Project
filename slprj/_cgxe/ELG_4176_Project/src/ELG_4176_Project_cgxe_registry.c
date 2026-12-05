@@ -53,10 +53,10 @@ static mxArray* cgxe_get_supported_modules(void)
   uint32_T* checksumData = NULL;
   mxChksum = mxCreateNumericMatrix(1, 4, mxUINT32_CLASS, mxREAL);
   checksumData = (uint32_T*) mxGetData(mxChksum);
-  checksumData[0] = 4233287520;
-  checksumData[1] = 4178561180;
-  checksumData[2] = 2262516864;
-  checksumData[3] = 1914208347;
+  checksumData[0] = 2203926465;
+  checksumData[1] = 708195664;
+  checksumData[2] = 775739073;
+  checksumData[3] = 1479966222;
   mxSetCell(mxModules, 0, mxChksum);
   return mxModules;
 }
@@ -73,20 +73,20 @@ static int cgxe_process_get_checksums(int nlhs, mxArray* plhs[], int nrhs, const
   {
     mxArray* mxModelChksum = mxCreateDoubleMatrix(1, 4, mxREAL);
     double* checksumData = (double*) mxGetData(mxModelChksum);
-    checksumData[0] = 2199160777;
-    checksumData[1] = 1620755044;
-    checksumData[2] = 3447974182;
-    checksumData[3] = 783099337;
+    checksumData[0] = 2974704041;
+    checksumData[1] = 3857687536;
+    checksumData[2] = 320697206;
+    checksumData[3] = 3561752904;
     mxSetField(mxChecksum, 0, "model", mxModelChksum);
   }
 
   {
     mxArray* mxMakefileChksum = mxCreateDoubleMatrix(1, 4, mxREAL);
     double* checksumData = (double*) mxGetData(mxMakefileChksum);
-    checksumData[0] = 3893706817;
-    checksumData[1] = 1911460367;
-    checksumData[2] = 1163510007;
-    checksumData[3] = 1924712064;
+    checksumData[0] = 396113759;
+    checksumData[1] = 1313245695;
+    checksumData[2] = 1256807725;
+    checksumData[3] = 1070477476;
     mxSetField(mxChecksum, 0, "makefile", mxMakefileChksum);
   }
 
@@ -103,10 +103,10 @@ static int cgxe_process_get_checksums(int nlhs, mxArray* plhs[], int nrhs, const
   {
     mxArray* mxOverallChksum = mxCreateDoubleMatrix(1, 4, mxREAL);
     double* checksumData = (double*) mxGetData(mxOverallChksum);
-    checksumData[0] = 2398858161;
-    checksumData[1] = 2153201600;
-    checksumData[2] = 672021156;
-    checksumData[3] = 1435401395;
+    checksumData[0] = 3654819428;
+    checksumData[1] = 2989549147;
+    checksumData[2] = 229535241;
+    checksumData[3] = 140342454;
     mxSetField(mxChecksum, 0, "overall", mxOverallChksum);
   }
 
@@ -176,9 +176,9 @@ static int cgxe_get_BuildInfoUpdate(int nlhs, mxArray * plhs[], int nrhs, const
   char tpChksum[64];
   mxGetString(prhs[1], tpChksum,sizeof(tpChksum)/sizeof(char));
   tpChksum[(sizeof(tpChksum)/sizeof(char)-1)] = '\0';
-  if (strcmp(tpChksum, "vLPFItRXOq1cC6xjN5SrIC") == 0) {
-    extern mxArray *cgxe_vLPFItRXOq1cC6xjN5SrIC_BuildInfoUpdate(void);
-    plhs[0] = cgxe_vLPFItRXOq1cC6xjN5SrIC_BuildInfoUpdate();
+  if (strcmp(tpChksum, "ADz2looGnnMifWcH62DAuB") == 0) {
+    extern mxArray *cgxe_ADz2looGnnMifWcH62DAuB_BuildInfoUpdate(void);
+    plhs[0] = cgxe_ADz2looGnnMifWcH62DAuB_BuildInfoUpdate();
     return 1;
   }
 
@@ -191,9 +191,9 @@ static int cgxe_get_fallback_info(int nlhs, mxArray * plhs[], int nrhs, const
   char tpChksum[64];
   mxGetString(prhs[1], tpChksum,sizeof(tpChksum)/sizeof(char));
   tpChksum[(sizeof(tpChksum)/sizeof(char)-1)] = '\0';
-  if (strcmp(tpChksum, "vLPFItRXOq1cC6xjN5SrIC") == 0) {
-    extern mxArray *cgxe_vLPFItRXOq1cC6xjN5SrIC_fallback_info(void);
-    plhs[0] = cgxe_vLPFItRXOq1cC6xjN5SrIC_fallback_info();
+  if (strcmp(tpChksum, "ADz2looGnnMifWcH62DAuB") == 0) {
+    extern mxArray *cgxe_ADz2looGnnMifWcH62DAuB_fallback_info(void);
+    plhs[0] = cgxe_ADz2looGnnMifWcH62DAuB_fallback_info();
     return 1;
   }
 

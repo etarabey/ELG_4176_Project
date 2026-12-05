@@ -8,7 +8,7 @@ LD = $(CC)
  
 MODEL     = ELG_4176_Project
 TARGET      = cgxe
-MODULE_SRCS   = m_vLPFItRXOq1cC6xjN5SrIC.c
+MODULE_SRCS   = m_ADz2looGnnMifWcH62DAuB.c
 MODEL_SRC  = ELG_4176_Project_cgxe.c
 MODEL_REG = ELG_4176_Project_cgxe_registry.c
 MAKEFILE    = ELG_4176_Project_cgxe.gmk
